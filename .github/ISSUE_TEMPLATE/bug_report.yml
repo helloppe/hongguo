@@ -1,0 +1,145 @@
+name: 🐞 问题反馈
+description: 播放异常、闪退、登录失败、界面错乱等使用问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先确认已更新到最新版本，并搜索是否已有相同问题。
+        为了尽快定位，请尽量填写下面的信息。
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题描述
+      description: 用一两句话说明发生了什么
+      placeholder: 例如：1080p 播放时画面花屏，其他清晰度正常
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      description: 在「设置 › 关于与更新」查看
+      placeholder: 例如：0.1.1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 10 / 11 (64 位)
+        - macOS (Intel)
+        - macOS (Apple 芯片)
+        - Linux x86_64
+        - 其他
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类型
+      options:
+        - 播放 / 解码 / 清晰度
+        - 卡顿 / 音画不同步 / 倍速
+        - 登录 / 账号
+        - 弹幕 / 评论 / 点赞 / 收藏
+        - 选剧 / 搜索 / 排行榜
+        - 下载 / 缓存 / 数据目录
+        - 界面 / 主题 / 皮肤
+        - 启动 / 闪退 / 报错弹窗
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: drama
+    attributes:
+      label: 涉及的剧名和集数
+      description: 播放或内容相关问题请填写
+      placeholder: 例如：某剧 第 3 集
+    validations:
+      required: false
+
+  - type: dropdown
+    id: quality
+    attributes:
+      label: 清晰度
+      description: 播放相关问题请填写
+      options:
+        - 未涉及播放
+        - 1080p
+        - 720p
+        - 480p
+        - 360p
+        - 自动
+        - 不确定
+    validations:
+      required: false
+
+  - type: dropdown
+    id: decoder
+    attributes:
+      label: 解码方式和播放模式
+      description: 在「设置 › 播放设置」查看；播放相关问题请填写
+      options:
+        - 未涉及播放
+        - 自动
+        - 硬解优先
+        - 软解
+        - 极稳播放模式
+        - 不确定
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重现步骤
+      description: 按顺序写下怎么触发这个问题
+      placeholder: |
+        1. 打开……
+        2. 点击……
+        3. 出现……
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 实际结果与预期结果
+      placeholder: 实际……；期望……
+    validations:
+      required: false
+
+  - type: textarea
+    id: error
+    attributes:
+      label: 报错信息 / 日志
+      description: 有弹窗报错请原文粘贴；没有可留空
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: media
+    attributes:
+      label: 截图或录屏
+      description: 直接拖入图片或视频即可
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已更新到最新版本，并确认问题仍然存在
+          required: true
+        - label: 我已搜索现有 Issue，没有重复反馈
+          required: true

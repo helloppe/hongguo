@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📥 下载最新版本
+    url: https://github.com/helloppe/hongguo/releases/latest
+    about: 三端安装包都在 Releases 页面
+  - name: 📖 使用说明与常见问题
+    url: https://github.com/helloppe/hongguo/blob/main/README.md
+    about: 播放、登录、解码、数据目录等问题先看 README
