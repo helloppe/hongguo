@@ -49,11 +49,11 @@ Windows 10 / 11 (64 位) · macOS (Intel 与 Apple 芯片) · Linux x86_64 · �
 
 **macOS**
 
-1. 解压得到 `短剧播放器.app`，拖到“应用程序”。
+1. 解压得到 `hongguo-player.app`（在访达中显示为“红果短剧”），拖到“应用程序”。
 2. 应用未签名，首次打开如提示“已损坏”或“无法验证开发者”，在终端执行：
 
    ```bash
-   xattr -cr /Applications/短剧播放器.app
+   xattr -cr /Applications/hongguo-player.app
    ```
 
    然后再打开。
