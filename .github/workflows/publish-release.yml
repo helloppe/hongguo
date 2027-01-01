@@ -29,6 +29,7 @@ jobs:
       - name: Publish v0.1.1 and remove v0.1.0
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           cat > notes.md <<'EOF'
